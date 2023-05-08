@@ -9,7 +9,7 @@ The PCVR release is pre-configured so that if you are on Windows, it will just u
 **Download LLM for PCVR version to work**
 
 The **one step **you have to take for quick start of the Windows PCVR version to work is to **download** the "llm" - 
-"large language model" used for the AI responses, since that it too big to put in a Github repo.  The release is pre-configured to use the GPT4all "Snoozy" model.  You can download it directly from gpt4all here: https://gpt4all.io/models/ggml-gpt4all-l13b-snoozy.bin and it is 7-8 gb.  You can read more about the gpt4all open source project on their website here: [GPT4All Website](https://gpt4all.io/index.html?s=09).  Once you download that model, put it in the same directory as the gordon-freeman-alpha.exe (probably will be renamed later to godot4-ai-npc.exe) you downloaded from the PCVR release.  
+"large language model" used for the AI responses, since that it too big to put in a Github repo.  The release is pre-configured to use the GPT4all "Groovy" model, which is licensed for commercial and non-commercial use.  You can download it directly from gpt4all here: [Groovy](https://gpt4all.io/models/ggml-gpt4all-j-v1.3-groovy.bin) and it is 3-4 gb.  You can read more about the gpt4all open source project on their website here: [GPT4All Website](https://gpt4all.io/index.html?s=09).  Once you download that model, put it in the same directory as the gordon-freeman-alpha.exe (probably will be renamed later to godot4-ai-npc.exe) you downloaded from the PCVR release.  
 
 **Run Godot Exe with PCVR Headset Running**
 
