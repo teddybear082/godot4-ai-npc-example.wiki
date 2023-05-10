@@ -39,19 +39,79 @@ You can get an eleven labs api key by going to elevenlabs.com. Insert it in elev
 The convai API key can be obtained from convai.com.  Like with Eleven, you need to either use one of the premade characters, create your own, or use the one provided (untested) in the example file, and put the character id for that character in the convai_character_id field in the quotes.  Put the convai API key in the entry for convai_api_key in the quotes.
 
 
-The options are explained in more detail below.
+The other config options are explained in more detail below.
 
 ## Speech to text options
 
 You have the following Speech to Text Options:
+
+* Wit (0)
+* Convai (1) - Not presently working due to a bug.
+* Whisper Online API (2)
+* Whisper.cpp (local, no API key required, only works on PCVR) (3)
+
+The numbers above correspond to what you put into the "ai_npc_stt_choice" field in the config file.  So, for example, that line would read "ai_npc_controller_stt_choice=3" for using whisper.cpp and it would read "ai_npc_controller_stt_choice=0" for using wit.ai.
 
 
 ## AI Brain options
 
 You have the following AI Brain Options:
 
+* Convai (0)
+* GPT-3.5-Turbo (1)
+* GPT4All (local, no API key required, only works on PCVR) (2)
 
+The numbers above correspond to what you put into the "ai_npc_controller_ai_brain_choice" field in the config file.  So, for example, that line would read ai_npc_controller_ai_brain_choice=2 for GPT4All and it would read ai_npc_controller_ai_brain_choice=0 for Convai.
+
+You also have the following more refined options:
+
+**For GPT-3.5-Turbo:**
+
+gpt_temperature - set the value with a floating number between 0 and 1.  Do not use quotes for this one, its a number.  The higher the more creative but "off topic" the responses will be.  Default is 0.5.
+
+gpt_npc_background_directions - this is the string that is sent as a "system instruction" to GPT.  Think of it as a short backstory of your character.  An example is provided for a robot factory worker.  Put what you want here in the quotes.
+
+gpt_sample_npc_question - This is a sample question that reinforces your character and is sent with your prompt.  An example is provided for a robot factory worker.  Put what you want here in the quotes.
+
+gpt_sample_npc_response - This is a sample response to the question above to reinforce your character and is sent with your prompt.  An example is provided for a robot factory worker.  Put what you want here in the quotes.
+
+**For GPT-4-All (PCVR only):**
+
+gpt4all_model_name - the default is ggml-gpt4all-j-v1.3-groovy.bin. You can get different compatible models on gpt4all's website, gpt4all.io.  Put any downloaded models into the same directory as your executable file.  Then, put the name of the model in this field in quotes.
+
+Changing other gpt4all options:
+
+You can also directly edit the gpt4all.json and example_prompt.txt file that comes with the release.  You can experiment with different settings and prompts this way.
+
+**For Convai**
+
+You can make different characters on convai's website with different voices, and then copy the character id to the convai_character_id field in quotes to try out your different characters.
 
 ## Text to speech options
 
 You have the following Text to Speech Options:
+
+* Godot (0) - uses Windows Text to Speech, PCVR only, need to have English Text to Speech installed.
+
+* Eleven Labs (1) - Uses voices at ElevenLabs.com that you have created
+
+* Convai (2) - Uses either standalone speech option (see below) if not using Convai as the AI Brain, or uses the voice you have associated with your Convai character if using Convai as the AI Brain.
+
+* Wit (3) - Uses Wit.ai's voice options
+
+The numbers above correspond to what you put into the "ai_npc_controller_tts_choice" field in the config file.  So, for example, that line would read ai_npc_controller_tts_choice=2 for Convai Text to Speech and it would read ai_npc_controller_tts_choice=0 for Godot native / Windows native text to speech.
+
+You also have the following more detailed options for text to speech:
+
+**Convai**
+
+convai_standalone_tts_voice - here you can choose a string of one of the strings shown on Convai's website for voices if you are using Convai as the voice without using Convai as the AI brain.  Enter your option in quotes, example: convai_standalone_tts_voice="WUMale 1".
+
+**Wit.ai**
+
+wit_ai_tts_voice - here you can choose a string of one of the available voices shown on Wit.ai's website for text to speech.  Enter your option in quotes, example: wit_ai_tts_voice="Vampire"
+
+var wit_ai_tts_speed - here you can enter the speed the wit.ai voice talks at from 0-100.  Enter it as a plain number, not in quotes.  Example: wit_ai_tts_speed=90
+
+var wit_ai_tts_pitch - here you can enter the pitch of the wit.ai voice talks at from 0-100.  Enter it as a plain number, not in quotes.  Example: wit_ai_tts_pitch=100
+
