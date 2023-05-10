@@ -12,7 +12,9 @@ This wiki page describes each and advanced options available to the user, as wel
 
 ## Config file explained
 
-The config file allows you to fine tune the experience, by setting your API keys, selecting which speech to text, ai brain and text to speech option to use, and setting the parameters of those options.  This allows a "bring your own key" model.
+The config file allows you to fine tune the experience, by setting your API keys, selecting which speech to text, ai brain and text to speech option to use, and setting the parameters of those options.  This allows a "bring your own key" model.  
+
+**If you're using Quest standalone**, after you input your revised options for the config file on your PC, you will need to use Sidequest's feature to download files onto your quest, naviage to android --> data --> godotainpc --> files --> documents and drag and drop the revised config file there.
 
 The config file will look something like this fresh after downloading:
 
