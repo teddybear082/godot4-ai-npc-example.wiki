@@ -11,4 +11,4 @@
 (2) advanced user options (using different API's for each step in the AI NPC process, changing voices, etc.) - click here: https://github.com/teddybear082/godot4-ai-npc-example/wiki/Advanced-User-Options
 
 
-(3) information on how to use the scripts in this project in your own project if you are a tinkerer or developer _[still in progress]_
+(3) information on how to use the scripts in this project in your own project if you are a tinkerer or developer - click here: https://github.com/teddybear082/godot4-ai-npc-example/wiki/Developers---Use-Scripts-in-your-own-project
