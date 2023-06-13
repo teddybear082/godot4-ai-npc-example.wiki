@@ -101,6 +101,8 @@ You have the following Text to Speech Options:
 
 * Wit (3) - Uses Wit.ai's voice options
 
+* XVASynth (4) - Uses XVASynth's headless server mode to produce text to speech using your chosen voice.  You need to have XVASynth installed from Steam or NexusMods, and at least one v3 compatible voice in the normal place where voice models are stored.  You then insert the voice model path into the config file where indicated (see below).  Only works on PCVR and Windows.
+
 The numbers above correspond to what you put into the "ai_npc_controller_tts_choice" field in the config file.  So, for example, that line would read ai_npc_controller_tts_choice=2 for Convai Text to Speech and it would read ai_npc_controller_tts_choice=0 for Godot native / Windows native text to speech.
 
 You also have the following more detailed options for text to speech:
@@ -117,3 +119,8 @@ var wit_ai_tts_speed - here you can enter the speed the wit.ai voice talks at fr
 
 var wit_ai_tts_pitch - here you can enter the pitch of the wit.ai voice talks at from 0-100.  Enter it as a plain number, not in quotes.  Example: wit_ai_tts_pitch=100
 
+**XVASynth**
+
+xVASynth_model_path - here you can enter the path to your v3 compatible voice model where XVASynth expects those models to be installed normally. 
+ You must install in the normal model location so that the program can use the path to create an automatic .bat file to run server mode for XVASynth. 
+ _Example:_ xVASynth_model_path="D:/DExtraSteamGames/steamapps/common/xVASynth/resources/app/models/other/x_italianplumber"
