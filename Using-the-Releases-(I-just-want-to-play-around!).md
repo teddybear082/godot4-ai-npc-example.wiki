@@ -9,11 +9,23 @@ The PCVR release is pre-configured so that if you are on Windows, it will just u
 **Download LLM for PCVR version to work**
 
 The **one step **you have to take for quick start of the Windows PCVR version to work is to **download** the "llm" - 
-"large language model" used for the AI responses, since that it too big to put in a Github repo.  The release is pre-configured to use the GPT4all "Groovy" model, which is licensed for commercial and non-commercial use.  You can download it directly from gpt4all here: [Groovy](https://gpt4all.io/models/ggml-gpt4all-j-v1.3-groovy.bin) and it is 3-4 gb.  You can read more about the gpt4all open source project on their website here: [GPT4All Website](https://gpt4all.io/index.html?s=09).  Once you download that model, put it in the same directory as the gordon-freeman-alpha.exe (probably will be renamed later to godot4-ai-npc.exe) you downloaded from the PCVR release.  
+"large language model" used for the AI responses, since that it too big to put in a Github repo.  The release is pre-configured to use the GPT4all "Groovy" model, which is licensed for commercial and non-commercial use.  You can download it directly from gpt4all here: [Groovy](https://gpt4all.io/models/ggml-gpt4all-j-v1.3-groovy.bin) and it is 3-4 gb.  You can read more about the gpt4all open source project on their website here: [GPT4All Website](https://gpt4all.io/index.html?s=09).  Once you download that model, put it in the same directory as the godot4ai-npc.exe you downloaded from the PCVR release.  
 
-**Run Godot Exe with PCVR Headset Running**
+**Edit Config File and Run Godot Exe with PCVR Headset Running**
 
-Then just run gordon-freeman-alpha.exe (or if later renamed, godot4-ai-npc.exe) with your VR Headset on and connected to VR and everything should run.  If you have any issues, post an issue to Github or find me on the Godot discord XR channel.
+Open the ai_npc_api_keys.cfg file in a text editor.  If you don't want to use any paid services, then set the following variables in the config file:
+
+```
+[ai_npc_options]
+
+ai_npc_controller_tts_choice=0
+ai_npc_controller_ai_brain_choice=2
+ai_npc_controller_stt_choice=3
+```
+
+This will use a local whisper install for speech to text, GPT4all as mentioned above for AI, and your windows native text to speech.
+
+Then just run godot4-ai-npc.exe with your VR Headset on and connected to VR and everything should run.  If you have any issues, post an issue to Github or find me on the Godot discord XR channel.
 
 Instructions are located inside the experience in VR, but basically just point at the NPC, click your trigger to start your microphone, say something, then press trigger again while pointing at the NPC to end your microphone to send your speech to the NPC.  You can also walk close to the NPC and press the B/Y button instead to start / stop your mic.
 
